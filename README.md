@@ -73,7 +73,7 @@ smart_water_meter/
 ## 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tuusuario/smart_water_meter.git
+git clone https://github.com/RoyEspinosa/smart_water_meter.git
 cd smart_water_meter
 ```
 
@@ -193,9 +193,9 @@ Proyecto desarrollado por el Equipo 7 — UPAEP.
 
 ### Integrantes
 
-* Rodrigo
-* Equipo de desarrollo Smart Water Meter
-
+* Rodrigo Espinosa
+* Manuel Castillo
+* Jesus Pineda
 ---
 
 # 📄 Licencia
